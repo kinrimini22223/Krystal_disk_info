@@ -1,5 +1,7 @@
 # 💎 Krystal_disk_info
 
+<img src="./Image.png" width="100%">
+
 **Krystal_disk_info** is a minimalist, terminal-based storage health monitor for Linux, paying homage to the legendary **CrystalDiskInfo**.
 
 Designed for enthusiasts who want to keep an eye on their **SSD/HDD** health, remaining life, and temperature with a single, clean command. The "K" in Krystal represents a dedication to the **KDE/Kubuntu** ecosystem.
